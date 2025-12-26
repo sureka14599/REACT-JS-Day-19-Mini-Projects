@@ -1,0 +1,11 @@
+.box {
+  padding: 20px;
+  background-color: #0f491d;
+  border-radius: 6px;
+}
+
+.denied {
+  color: red;
+  font-weight: bold;
+  font-size: larger;
+}

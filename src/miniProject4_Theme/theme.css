@@ -1,0 +1,15 @@
+.card {
+  padding: 30px;
+  border-radius: 8px;
+  font-size: larger;
+}
+
+.light {
+  background: #f8f9fa;
+  color: #000;
+}
+
+.dark {
+  background: #343a40;
+  color: #fff;
+}

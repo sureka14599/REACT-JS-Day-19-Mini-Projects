@@ -1,0 +1,8 @@
+.error {
+  color: red;
+  font-weight: bold;
+}
+.loading {
+  font-style: italic;
+  color: gray;
+}
